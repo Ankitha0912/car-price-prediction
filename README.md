@@ -21,8 +21,3 @@ A machine learning project that predicts the price of cars — both **Fuel-based
 - **R² Score**: 0.95
 - **MAE**: 190,113.52
 - **RMSE**: 442,071.65
-
-## 🚀 How to Run
-```bash
-pip install -r requirements.txt
-streamlit run app.py
